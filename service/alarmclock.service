@@ -1,0 +1,14 @@
+[Unit]
+Description=Alarm clock watcher
+After=default.target
+
+[Service]
+Type=simple
+# Placeholders are filled in by install-linux.sh (__PYTHON__, __PROJECT_DIR__).
+ExecStart=__PYTHON__ -m alarmclock run --tick 15 --ring-seconds 90
+WorkingDirectory=__PROJECT_DIR__
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

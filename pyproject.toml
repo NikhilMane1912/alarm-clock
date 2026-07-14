@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarmclock"
+version = "1.0.0"
+description = "A dependency-free command-line alarm clock, timer, and snooze."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Nikhil" }]
+keywords = ["alarm", "clock", "cli", "timer", "terminal"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []  # intentionally none — standard library only
+
+[project.scripts]
+alarm = "alarmclock.cli:main"
+
+[tool.setuptools]
+packages = ["alarmclock"]
